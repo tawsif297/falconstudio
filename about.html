@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}Team - Falcon Bird Studio{% endblock %}
+{% block content %}
+<section id="team">
+    <div class="container">
+        <h2>Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-photo"><img src="{{ url_for('static', filename='images/adi.jpg') }}" alt="Adi Islam"></div>
+                <h3>Adi Islam</h3>
+                <p>Web Developer</p>
+                <p>Expert in building responsive and dynamic websites with modern technologies, ensuring seamless user experiences.</p>
+                <div class="social-links">
+                    <a href="https://youtube.com" target="_blank"><img src="{{ url_for('static', filename='images/yt.jpg') }}" alt="YouTube"></a>
+                    <a href="https://github.com" target="_blank"><img src="{{ url_for('static', filename='images/git.jpg') }}" alt="GitHub"></a>
+                    <a href="https://facebook.com" target="_blank"><img src="{{ url_for('static', filename='images/fb.jpg') }}" alt="Facebook"></a>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo"><img src="{{ url_for('static', filename='images/adil.jpg') }}" alt="Adil Hassan"></div>
+                <h3>Adil Hassan (Aximize)</h3>
+                <p>Video Editor</p>
+                <p>Specializes in high-energy video editing for YouTube and social media, crafting engaging cinematic content.</p>
+                <div class="social-links">
+                    <a href="https://youtube.com" target="_blank"><img src="{{ url_for('static', filename='images/yt.jpg') }}" alt="YouTube"></a>
+                    <a href="https://github.com" target="_blank"><img src="{{ url_for('static', filename='images/git.jpg') }}" alt="GitHub"></a>
+                    <a href="https://facebook.com" target="_blank"><img src="{{ url_for('static', filename='images/fb.jpg') }}" alt="Facebook"></a>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo"><img src="{{ url_for('static', filename='images/tanzeem.jpg') }}" alt="Tanzeem Shahriar"></div>
+                <h3>Tanzeem Shahriar</h3>
+                <p>Thumbnail Designer</p>
+                <p>Creates eye-catching thumbnails optimized for CTR, blending creativity with graphic design expertise.</p>
+                <div class="social-links">
+                    <a href="https://youtube.com" target="_blank"><img src="{{ url_for('static', filename='images/yt.jpg') }}" alt="YouTube"></a>
+                    <a href="https://github.com" target="_blank"><img src="{{ url_for('static', filename='images/git.jpg') }}" alt="GitHub"></a>
+                    <a href="https://facebook.com" target="_blank"><img src="{{ url_for('static', filename='images/fb.jpg') }}" alt="Facebook"></a>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo"><img src="{{ url_for('static', filename='images/meherab.jpeg') }}" alt="Meherab Hasan"></div>
+                <h3>Meherab Hasan</h3>
+                <p>Audio Designer</p>
+                <p>Master of audio editing, mixing, and mastering, delivering crystal-clear soundscapes for all projects.</p>
+                <div class="social-links">
+                    <a href="https://youtube.com" target="_blank"><img src="{{ url_for('static', filename='images/yt.jpg') }}" alt="YouTube"></a>
+                    <a href="https://github.com" target="_blank"><img src="{{ url_for('static', filename='images/git.jpg') }}" alt="GitHub"></a>
+                    <a href="https://facebook.com" target="_blank"><img src="{{ url_for('static', filename='images/fb.jpg') }}" alt="Facebook"></a>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-photo"><img src="{{ url_for('static', filename='images/rayhan.jpeg') }}" alt="Rayhan"></div>
+                <h3>Rayhan</h3>
+                <p>Graphics Designer</p>
+                <p>Focuses on innovative graphic design solutions, bringing visual concepts to life with precision and style.</p>
+                <div class="social-links">
+                    <a href="https://youtube.com" target="_blank"><img src="{{ url_for('static', filename='images/yt.jpg') }}" alt="YouTube"></a>
+                    <a href="https://github.com" target="_blank"><img src="{{ url_for('static', filename='images/git.jpg') }}" alt="GitHub"></a>
+                    <a href="https://facebook.com" target="_blank"><img src="{{ url_for('static', filename='images/fb.jpg') }}" alt="Facebook"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
